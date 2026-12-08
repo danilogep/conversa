@@ -6,13 +6,13 @@ Projeto autoral demonstrativo. Studio Aurora é uma empresa fictícia. As imagen
 
 Título:
 
-Conversa — chatbot e automação de atendimento
+Conversa | Chatbot e automação de atendimento
 
 Descrição curta:
 
 Demo de atendimento com WhatsApp e Instagram simulados. Respostas por regras, orçamento com consentimento, coleta de nome, serviço e período, transferência para humano com pausa do bot, base editável e exportação. Interface responsiva e backend local Python/FastAPI com testes de webhooks e deduplicação. Dados fictícios; sem integração real com a Meta ou IA generativa.
 
-O título e o texto foram preparados dentro das referências locais de 50 e 400 caracteres. Esses limites não foram confirmados em documentação oficial atual do formulário; não são apresentados como exigências vigentes. Confira o contador ao cadastrar. Não foi necessário acessar ou alterar o perfil.
+Os limites de 50 caracteres no título e 400 na descrição foram confirmados no formulário autenticado do 99Freelas em 08/12/2026. O cadastro utilizou 45 e 370 caracteres, respectivamente. A ficha foi salva após autorização explícita do usuário.
 
 ## Workana
 
@@ -42,4 +42,4 @@ Habilidades sugeridas: Python, FastAPI, JavaScript, API REST, SQLite, automaçã
 
 Não adicionar contatos pessoais, QR codes ou links externos aos textos de propostas. Os textos acima estão prontos para fichas, sem links. Não divulgar a URL privada como demo aberta a contratantes. Para apresentar antes de alterar permissões, use as capturas como anexos ou na ficha, conforme as opções da plataforma.
 
-A [ajuda oficial da Workana sobre portfólio](https://help.workana.com/hc/pt/articles/360041612974-Como-fa%C3%A7o-para-mostrar-meu-portf%C3%B3lio), consultada em 08/12/2026, orienta apresentar trabalhos pelo perfil ou anexos sem contatos. Os textos desta entrega seguem a restrição mais conservadora solicitada pelo usuário: sem contatos nem URLs nas propostas. Nenhuma proposta foi enviada e nenhum perfil foi publicado ou editado.
+A [ajuda oficial da Workana sobre portfólio](https://help.workana.com/hc/pt/articles/360041612974-Como-fa%C3%A7o-para-mostrar-meu-portf%C3%B3lio), consultada em 08/12/2026, orienta apresentar trabalhos pelo perfil ou anexos sem contatos. Os textos desta entrega seguem a restrição mais conservadora solicitada pelo usuário: sem contatos nem URLs nas propostas. Nenhuma proposta foi enviada. Após autorização explícita do usuário, as fichas do Conversa foram cadastradas nas duas plataformas; veja `cadastros-portfolio.md` para o conteúdo e a confirmação.

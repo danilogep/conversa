@@ -2,6 +2,10 @@
 
 Demonstração independente de chatbot e automação de atendimento para portfólio. O Studio Aurora é um estúdio de beleza **fictício**. Os canais WhatsApp e Instagram da interface são **simulados**; não há conexão com contas reais, IA generativa ou agendamento efetivo.
 
+![Caixa de atendimento do Conversa](docs/images/01-atendimento-desktop.jpg)
+
+Da dúvida frequente ao pedido organizado: teste a coleta com consentimento, assuma o atendimento e acompanhe a pausa efetiva do bot. [Roteiro de um minuto](docs/roteiro-demo.md) · [Capturas dos fluxos](docs/images) · [Validação executada](docs/validacao.md).
+
 ## Executar a demonstração
 
 Requer Node.js para os testes e Python 3.12 para servir os arquivos. O frontend não tem dependências npm.
@@ -98,4 +102,4 @@ Os testes da API usam `httpx.ASGITransport`, banco temporário e payloads fictí
 - [Capturas reais da interface](docs/images)
 - [Situação da publicação](docs/publicacao.md)
 
-O projeto Sites existente é `appgprj_6b11847aa8a88191b10a1fcb8ee153a5`. A audiência permanece privada; publicação não implica acesso de contratantes. Nenhum perfil ou ficha das plataformas foi alterado.
+O projeto Sites existente é `appgprj_6b11847aa8a88191b10a1fcb8ee153a5`. A demo foi publicada com sucesso, mantendo a audiência privada; publicação não implica acesso de contratantes. Após autorização explícita do usuário, fichas do Conversa foram cadastradas no 99Freelas e na Workana em 08/12/2026, com capturas reais e sem link privado. Veja [o registro dos cadastros](docs/cadastros-portfolio.md).
