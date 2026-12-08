@@ -1,0 +1,11 @@
+[
+ {"name":"pedido completo","inputs":["Quero um orçamento","Sim","Marina Costa","Corte","Tarde"],"status":"waiting","stage":"done","lead":{"consent":true,"name":"Marina Costa","service":"Corte","period":"Tarde"}},
+ {"name":"recusa","inputs":["Quero agendar","Não"],"status":"bot","stage":"idle","lead":{}},
+ {"name":"cancelamento","inputs":["Quero agendar","Sim","Marina","cancelar"],"status":"bot","stage":"idle","lead":{}},
+ {"name":"transferência explícita","inputs":["Quero falar com uma pessoa","Quais são os preços?"],"status":"waiting","stage":"idle","lead":{}},
+ {"name":"duas dúvidas sem resposta","inputs":["xyzabc","qwerty"],"status":"waiting","stage":"idle","lead":{}},
+ {"name":"saudação zera falhas","inputs":["xyzabc","Olá","qwerty"],"status":"bot","stage":"idle","lead":{}},
+ {"name":"validação de etapas","inputs":["Quero agendar","talvez","Sim","A","Marina","Massagem","Corte","noite","Manhã"],"status":"waiting","stage":"done","lead":{"consent":true,"name":"Marina","service":"Corte","period":"Manhã"}},
+ {"name":"FAQ desativada","config":{"faqEnabled":false},"inputs":["preços","horário"],"status":"waiting","stage":"idle","lead":{}},
+ {"name":"qualificação desativada","config":{"qualificationEnabled":false},"inputs":["Quero um orçamento"],"status":"bot","stage":"idle","lead":{}}
+]

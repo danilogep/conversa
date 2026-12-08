@@ -1,0 +1,11 @@
+{
+  "company": "Studio Aurora",
+  "description": "Estúdio de beleza fictício usado nesta demonstração.",
+  "hours": "Atendemos de segunda a sexta, das 9h às 18h, e sábado, das 9h às 13h.",
+  "address": "Estamos na Rua das Flores, 120, Centro. Endereço fictício para demonstração.",
+  "pricing": "Na nossa tabela ilustrativa: corte a partir de R$ 80, coloração a partir de R$ 180 e tratamento a partir de R$ 120. O valor final é confirmado pela equipe.",
+  "services": ["Corte", "Coloração", "Tratamento"],
+  "welcome": "Olá! Sou a assistente do Studio Aurora. Posso informar preços e horários, registrar um pedido de orçamento ou chamar nossa equipe. Como posso ajudar?",
+  "faqEnabled": true,
+  "qualificationEnabled": true
+}

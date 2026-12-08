@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {newConversation,respond,normalize,suggestions} from '../dist/engine.js';
+const cfg=JSON.parse(readFileSync(new URL('../dist/config.json',import.meta.url)));
+const scenarios=JSON.parse(readFileSync(new URL('./scenarios.json',import.meta.url)));
+for(const s of scenarios)test(s.name,()=>{const c=newConversation('test','whatsapp','Visitante');for(const input of s.inputs)respond(c,input,{...cfg,...s.config});assert.equal(c.status,s.status);assert.equal(c.stage,s.stage);assert.deepEqual(c.lead,s.lead)});
+test('FAQ usa conteúdo editado e normaliza acentos',()=>{const c=newConversation('t','instagram','Visitante');assert.equal(normalize('  OlÁ  '),'ola');for(const [q,key] of [['Qual o preço?','pricing'],['Qual horário?','hours'],['Onde fica?','address'],['Oi','welcome']])assert.equal(respond(c,q,{...cfg,[key]:'Resposta editada'}),'Resposta editada')});
+test('pausa preserva estado e não retorna resposta',()=>{for(const status of ['waiting','human']){const c=newConversation('t','whatsapp','V');c.status=status;const before=structuredClone(c);assert.equal(respond(c,'Quero agendar',cfg),null);assert.deepEqual(c,before)}});
+test('desativar coleta no meio limpa campos; vazio é ignorado',()=>{const c=newConversation('t','whatsapp','V');for(const s of ['Quero agendar','Sim','Marina'])respond(c,s,cfg);respond(c,'Oi',{...cfg,qualificationEnabled:false});assert.deepEqual(c.lead,{});assert.equal(c.stage,'idle');assert.equal(respond(c,'  ',cfg),null)});
+test('sugestões acompanham etapas',()=>{const c=newConversation('t','whatsapp','V');respond(c,'Quero agendar',cfg);assert.deepEqual(suggestions(c),['Sim','Não'])});
